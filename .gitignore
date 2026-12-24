@@ -1,0 +1,25 @@
+# Godot generated files
+.godot/
+.import/
+.mono/
+# Builds / local artifacts
+/build/
+/exports/
+/dist/
+*.log
+*.tmp
+*.bak
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Reference images (not shipped)
+/references/*
+!/references/*.md
+!/references/.gdignore
+# Secrets
+.env
+.env.*
+!.env.example
+export_credentials.cfg
