@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "MIC_INTRO"
+msgstr "The game uses your mic. Nothing is recorded."
+
+msgid "MIC_SILENCE"
+msgstr "Stay quiet for 3 seconds"
+
+msgid "MIC_SPEAK"
+msgstr "Say a phrase in your normal voice"
+
+msgid "MIC_RETRY"
+msgstr "No speech detected. Try speaking again."
+
+msgid "MIC_LEVEL"
+msgstr "Microphone level"
+
+msgid "MIC_UNAVAILABLE"
+msgstr "Mic unavailable. Check your device and Windows permissions."
+
+msgid "MIC_OFF"
+msgstr "Microphone off"
+
+msgid "MIC_DEFAULT"
+msgstr "System default"
+
+msgid "MIC_START"
+msgstr "Enable"
+
+msgid "MIC_DISABLE"
+msgstr "Play without mic"
+
+msgid "MIC_AGAIN"
+msgstr "Set up"
+
+msgid "MIC_STOP"
+msgstr "Disable"

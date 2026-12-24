@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/rooms/bunks.tscn" id="1_room"]
+[ext_resource type="Script" path="res://scripts/ui/mic_hud.gd" id="2_hud"]
 
 [node name="Main" type="Node3D"]
 
@@ -11,3 +12,36 @@ position = Vector3(-1.65, 1.65, 4.4)
 rotation_degrees = Vector3(-5, -11, 0)
 current = true
 fov = 78
+
+[node name="MicHUD" type="CanvasLayer" parent="."]
+script = ExtResource("2_hud")
+
+[node name="Panel" type="PanelContainer" parent="MicHUD"]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 424.0
+offset_bottom = 64.0
+
+[node name="Content" type="VBoxContainer" parent="MicHUD/Panel"]
+theme_override_constants/separation = 8
+
+[node name="Status" type="Label" parent="MicHUD/Panel/Content"]
+autowrap_mode = 2
+
+[node name="Device" type="OptionButton" parent="MicHUD/Panel/Content"]
+fit_to_longest_item = false
+text_overrun_behavior = 3
+
+[node name="Meter" type="ProgressBar" parent="MicHUD/Panel/Content"]
+custom_minimum_size = Vector2(0, 10)
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="Actions" type="HBoxContainer" parent="MicHUD/Panel/Content"]
+
+[node name="Start" type="Button" parent="MicHUD/Panel/Content/Actions"]
+size_flags_horizontal = 3
+
+[node name="Stop" type="Button" parent="MicHUD/Panel/Content/Actions"]
+size_flags_horizontal = 3

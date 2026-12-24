@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "MIC_INTRO"
+msgstr "Игра слышит микрофон. Записи нет."
+
+msgid "MIC_SILENCE"
+msgstr "Тишина 3 секунды"
+
+msgid "MIC_SPEAK"
+msgstr "Скажи обычную фразу"
+
+msgid "MIC_RETRY"
+msgstr "Речь не слышна. Скажи фразу ещё раз."
+
+msgid "MIC_LEVEL"
+msgstr "Громкость микрофона"
+
+msgid "MIC_UNAVAILABLE"
+msgstr "Микрофон недоступен. Проверь устройство и доступ в Windows."
+
+msgid "MIC_OFF"
+msgstr "Микрофон выключен"
+
+msgid "MIC_DEFAULT"
+msgstr "По умолчанию"
+
+msgid "MIC_START"
+msgstr "Включить"
+
+msgid "MIC_DISABLE"
+msgstr "Без микрофона"
+
+msgid "MIC_AGAIN"
+msgstr "Настроить"
+
+msgid "MIC_STOP"
+msgstr "Выключить"
