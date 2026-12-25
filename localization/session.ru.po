@@ -1,0 +1,853 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "EVENT_SLAM"
+msgstr "[хлопнула дверца шкафа]"
+
+msgid "EVENT_CUP"
+msgstr "[упала кружка]"
+
+msgid "LOOT_BATTERY"
+msgstr "Батарейка"
+
+msgid "TALK_START"
+msgstr "E   поговорить"
+
+msgid "TALK_TEAM"
+msgstr "— %s"
+
+msgid "TALK_WOKEN"
+msgstr "А? Кто… Фу ты, пацаны. Который час-то?"
+
+msgid "TALK_HELLO"
+msgstr "О, гости. Со школы, что ли? Через решётку пролезли?"
+
+msgid "ASK_FOOD"
+msgstr "Мы вам хлеба принесли."
+
+msgid "ASK_BYE"
+msgstr "Ладно, мы пойдём."
+
+msgid "ASK_YES"
+msgstr "Держите. Спасибо за батарейку."
+
+msgid "ASK_CANCEL"
+msgstr "Нет, батарейка не нужна."
+
+msgid "TALK_OFFER"
+msgstr "Вот это дело. Хотите батарейку? Мне всё одно не к чему."
+
+msgid "TALK_TRADED"
+msgstr "Спасибо, малой. Свежий ещё, надо же."
+
+msgid "TALK_FULL"
+msgstr "Да у тебя рюкзак битком. Ну, заходите, как место будет."
+
+msgid "TALK_CANCEL"
+msgstr "Ну, смотрите сами."
+
+msgid "TALK_BYE"
+msgstr "Давайте. Дома-то знают, где вы? То-то."
+
+msgid "TALK_UPSET"
+msgstr "Всё, хватит. Сплю я."
+
+msgid "NET_PROMPT"
+msgstr " "
+
+msgid "NET_ADDRESS"
+msgstr "IP хоста"
+
+msgid "NET_HOST"
+msgstr "Собрать компанию"
+
+msgid "NET_JOIN"
+msgstr "Подключиться по IP"
+
+msgid "NET_LEAVE"
+msgstr "Выйти в меню"
+
+msgid "NET_RESUME"
+msgstr "Продолжить"
+
+msgid "NET_CONNECTING"
+msgstr "Подключение…"
+
+msgid "NET_FAILED"
+msgstr "Не удалось подключиться. Проверь IP: у друга должна быть открыта игра."
+
+msgid "NET_HOST_ERROR"
+msgstr "Не удалось создать игру. Проверь порт UDP 7000."
+
+msgid "NET_LOST"
+msgstr "Хост отключился"
+
+msgid "NET_CONTROLS"
+msgstr "Пауза"
+
+msgid "CASE_TAKE"
+msgstr "E — взять футляр"
+
+msgid "CASE_DROP"
+msgstr "G — бросить футляр"
+
+msgid "CASE_LIGHT"
+msgstr "F   фонарь"
+
+msgid "FOOD_DROP"
+msgstr "G   оставить хлеб"
+
+msgid "DOG_BREATH"
+msgstr "[частое дыхание]"
+
+msgid "HUMAN_SNORE"
+msgstr "[ровный храп]"
+
+msgid "SLEEP_RUSTLE"
+msgstr "[шорох ткани]"
+
+msgid "DOG_FAST"
+msgstr "[дыхание участилось]"
+
+msgid "HUMAN_GRUNT"
+msgstr "[сонное бормотание]"
+
+msgid "DOG_BARK"
+msgstr "[лай]"
+
+msgid "HUMAN_AWAKE"
+msgstr "[недовольное ворчание]"
+
+msgid "HUMAN_ALARM"
+msgstr "Эй… Кто там?"
+
+msgid "SWITCH_LANGUAGE"
+msgstr "English"
+
+msgid "ROOM_ENTRY"
+msgstr "ТАМБУР"
+
+msgid "ROOM_CORRIDOR"
+msgstr "КОРИДОР"
+
+msgid "ROOM_STORAGE"
+msgstr "СКЛАД"
+
+msgid "ROOM_BUNKS"
+msgstr "НАРЫ"
+
+msgid "SHELTER"
+msgstr "УБЕЖИЩЕ  № 12"
+
+msgid "EXIT_UP"
+msgstr "ВЫХОД  ↑"
+
+msgid "PIPE_RATTLE"
+msgstr "[низкий гул с дребезжанием]"
+
+msgid "DOG_WHINE"
+msgstr "[тихое поскуливание]"
+
+msgid "LOOT_CASE"
+msgstr "Чемоданчик"
+
+msgid "LOOT_METER"
+msgstr "Прибор со стрелкой"
+
+msgid "LOOT_RADIO"
+msgstr "Приёмник"
+
+msgid "LOOT_FILM"
+msgstr "Диафильмы"
+
+msgid "LOOT_RECORDER"
+msgstr "Кассетник"
+
+msgid "CASH"
+msgstr "%d ₽"
+
+msgid "TRIP_REPORT"
+msgstr "Что вынесли"
+
+msgid "TRIP_EMPTY"
+msgstr "Вернулись с пустыми руками"
+
+msgid "TRIP_TOTAL"
+msgstr "На барахолке дадут"
+
+msgid "TRIP_AGAIN"
+msgstr "Пойти ещё раз"
+
+msgid "TRIP_WAIT"
+msgstr "Хост решает, что дальше"
+
+msgid "TRIP_GO"
+msgstr "Спуск в будке с решёткой"
+
+msgid "TRIP_RETURN"
+msgstr "Ждём остальных"
+
+msgid "TRIP_HOST"
+msgstr "Все наверху"
+
+msgid "TRIP_FINISH"
+msgstr "E   по домам"
+
+msgid "BAG_FULL"
+msgstr "Рюкзак полный"
+
+msgid "LOOT_TAKE"
+msgstr "E   %s"
+
+msgid "LOOT_DROP"
+msgstr "G — бросить   %s"
+
+msgid "WAKE_VOICE"
+msgstr "Спящего разбудил голос"
+
+msgid "WAKE_RUN"
+msgstr "Спящего разбудил бег"
+
+msgid "WAKE_STEP"
+msgstr "Спящего разбудили шаги"
+
+msgid "WAKE_DROP"
+msgstr "Спящего разбудил грохот упавшей вещи"
+
+msgid "GAME_TITLE"
+msgstr "КТО ТАМ ВНИЗУ?"
+
+msgid "GAME_TAGLINE"
+msgstr "Спустились четверо. Обратно идут пятеро."
+
+msgid "MENU_SOLO"
+msgstr "Пойти одному"
+
+msgid "MENU_FRIEND"
+msgstr "Пойти с другом"
+
+msgid "MENU_SETTINGS"
+msgstr "Настройки"
+
+msgid "MENU_QUIT"
+msgstr "Выйти из игры"
+
+msgid "SET_PICTURE"
+msgstr "Картинка"
+
+msgid "SET_CONTROL"
+msgstr "Управление"
+
+msgid "SET_SOUND"
+msgstr "Звук"
+
+msgid "SET_MIC"
+msgstr "Микрофон"
+
+msgid "SET_DONE"
+msgstr "Готово"
+
+msgid "SET_QUALITY"
+msgstr "Качество графики"
+
+msgid "QUALITY_LOW"
+msgstr "Низкое"
+
+msgid "QUALITY_MEDIUM"
+msgstr "Среднее"
+
+msgid "QUALITY_HIGH"
+msgstr "Высокое"
+
+msgid "SET_BRIGHTNESS"
+msgstr "Яркость"
+
+msgid "SET_FOV"
+msgstr "Угол обзора"
+
+msgid "SET_FULLSCREEN"
+msgstr "Во весь экран"
+
+msgid "SET_VSYNC"
+msgstr "Вертикальная синхронизация"
+
+msgid "SET_HEAD_BOB"
+msgstr "Покачивание при ходьбе"
+
+msgid "SET_SHOW_FPS"
+msgstr "Показывать FPS"
+
+msgid "SET_MOUSE"
+msgstr "Чувствительность мыши"
+
+msgid "SET_INVERT"
+msgstr "Инверсия по вертикали"
+
+msgid "SET_MASTER"
+msgstr "Общая громкость"
+
+msgid "SET_WORLD"
+msgstr "Звуки мира"
+
+msgid "SET_VOICE"
+msgstr "Голоса друзей"
+
+msgid "SET_SUBTITLES"
+msgstr "Подписи к звукам"
+
+msgid "SET_MIC_GAIN"
+msgstr "Чувствительность микрофона"
+
+msgid "SET_MIC_METER"
+msgstr "Показывать, как меня слышно"
+
+msgid "SET_KEYS"
+msgstr "WASD   идти\nShift   бежать\nCtrl   пригнуться\nE   открыть, взять, поговорить\nTab   рюкзак\nM   план убежища\nG   положить последнюю вещь\nF   фонарь\nR   перекличка\nQ   «ты кто?»\nV   говорить с друзьями"
+
+msgid "INTRO_TITLE"
+msgstr "Микрофон"
+
+msgid "INTRO_TEXT"
+msgstr "Говорят, внизу кто-то есть. И слух у него хороший."
+
+msgid "INTRO_NEXT"
+msgstr "Дальше"
+
+msgid "NOTE_READ"
+msgstr "E   прочитать"
+
+msgid "NOTE_COUNT"
+msgstr "Бумаг прочитано: %d из %d"
+
+msgid "NOTE_PLAN"
+msgstr "9 «Б», завтра\n\n1. фонарь (проверить!!)\n2. хлеб деду\n3. батарейки\n4. старые кеды, там вода\n\nГлавный вход заложен, лезть через будку, где решётка. Внизу щитовая, Лёха говорит, свет ещё живой, если найти предохранители. И второй этаж вниз есть, только он затоплен.\nДед нормальный. Собаку не гладить.\n\nсбор в 18:00 за гаражами, маме скажи, что у Лёхи"
+
+msgid "NOTE_LOG"
+msgstr "ЖУРНАЛ ОСМОТРА сооружения № 12\n\n04.03.86  Сухо. Крылов\n18.10.86  Учения, двое суток. Крылов\n20.10.86  Отсек № 4 заложить кирпичом. Из плана убрать. Крылов\n02.09.87  Насос не работает. Крылов\n19.01.89  Сухо. Кладка в № 4 цела. Крылов\n08.10.91  Кладка разобрана. Кирпич лежит с нашей стороны. Крылов"
+
+msgid "NOTE_KNOCK"
+msgstr "Кто читает — в синюю дверь не стучите.\n\nМы стучали. Нам ответили.\n\n14 февраля, пятеро из седьмой школы"
+
+msgid "NOTE_STOCK"
+msgstr "СКЛАД ИМУЩЕСТВА ГО\n\nВыдано на учения кружек — 16.\nСдано — 17.\nЛишняя чёрная, не нашего образца. Оставил в четвёртом.\n\nКладовщик Сёмин"
+
+msgid "NOTE_LIST"
+msgstr "ОТСЕК № 3. Учения, список размещения\n\nМест — 16. Заняли — 16.\n\nПриписка: ночью кто-то ходит между нарами и садится на край. Все лежат на местах, я светил."
+
+msgid "NOTE_ROLL"
+msgstr "ПУЛЬТ. Дежурный журнал, учения\n\n18.10  20:00  Двери закрыты. Внутри 16 чел.\n18.10  21:00  Перекличка. Отозвались 17.\n18.10  21:10  Повторно. 17.\n18.10  21:20  По фамилиям, в лицо. 16.\n19.10  02:40  Звонок из отсека № 4. Молчат. В отсеке № 4 телефона нет.\n19.10  03:00  Больше не считаем."
+
+msgid "NOTE_MEDIC"
+msgstr "Медпост, 19 октября\n\nМерила температуру всем подряд, в темноте, с фонариком. У всех 36,6.\n\nУ последнего руки ледяные. Спросила фамилию — засмеялся. Записала семнадцатым.\n\nУтром смотрю: градусников у меня шестнадцать, и все на месте."
+
+msgid "NOTE_POWER"
+msgstr "ПОРЯДОК ВКЛЮЧЕНИЯ\n\n1. Проверить предохранители — 3 шт.\n2. Рубильник вверх.\n3. Лампа горит — питание есть.\n\nкарандашом:\nдва опять кто-то вынул и сунул по ящикам. Третий раз за месяц. На замок запирал!  Мишин"
+
+msgid "NOTE_LAST"
+msgstr "Нас спустилось шестнадцать.\n\nОн отзывается, когда считают. Голос каждый раз чей-то.\n\nОн не злой. Он просто хочет подняться вместе со всеми. Поэтому дверь заложили.\n\nЕсли откроете — на выходе не пересчитывайтесь."
+
+msgid "TRIP_DOWN"
+msgstr "Спустились"
+
+msgid "TRIP_UP"
+msgstr "Поднялись"
+
+msgid "TRIP_EXTRA"
+msgstr "Пересчитались у гаражей. Потом ещё раз."
+
+msgid "TRIP_DARK"
+msgstr "Свет внизу так и не включили"
+
+msgid "TRIP_DOOR"
+msgstr "Синяя дверь осталась закрытой"
+
+msgid "BAG_TITLE"
+msgstr "Рюкзак   %d / %d"
+
+msgid "BAG_EMPTY"
+msgstr "Пусто"
+
+msgid "BAG_HELP"
+msgstr "Нажми на вещь, чтобы положить её на пол"
+
+msgid "BAG_ITEM"
+msgstr "%s,  %d ₽"
+
+msgid "WAKE_TOUCH"
+msgstr "Спящего разбудили рукой"
+
+msgid "LOOT_FUSE"
+msgstr "Предохранитель"
+
+msgid "LOOT_WHEEL"
+msgstr "Штурвал от двери"
+
+msgid "LOOT_DOSIMETER"
+msgstr "Дозиметр в чехле"
+
+msgid "LOOT_BADGE"
+msgstr "Значок «ГТО»"
+
+msgid "LOOT_JOURNAL"
+msgstr "Журнал отсека № 4"
+
+msgid "THING_CRAWL"
+msgstr "E   лезть вниз"
+
+msgid "THING_CLIMB"
+msgstr "E   лезть наверх"
+
+msgid "THING_SWITCH"
+msgstr "E   поднять рубильник"
+
+msgid "THING_SWITCH_OFF"
+msgstr "E   опустить рубильник"
+
+msgid "THING_FUSE"
+msgstr "Не хватает предохранителей: %d из 2"
+
+msgid "THING_FUSE_PUT"
+msgstr "E   вставить предохранитель: %d из 2"
+
+msgid "THING_KNOCK"
+msgstr "E   постучать"
+
+msgid "THING_WHEEL"
+msgstr "E   надеть штурвал"
+
+msgid "THING_OPEN_DOOR"
+msgstr "E   крутить штурвал"
+
+msgid "THING_PHONE"
+msgstr "E   снять трубку"
+
+msgid "THING_FAN"
+msgstr "E   крутить ручку"
+
+msgid "THING_TAP"
+msgstr "E   открыть кран"
+
+msgid "THING_OPEN"
+msgstr "E   открыть"
+
+msgid "THING_ANSWERED"
+msgstr "[стук с той стороны]"
+
+msgid "THING_DEAD_LINE"
+msgstr "[в трубке тишина]"
+
+msgid "EVENT_RING"
+msgstr "[звонит телефон]"
+
+msgid "EVENT_LINE"
+msgstr "«…семнадцатый на месте…»"
+
+msgid "TALK_WAKE"
+msgstr "E   разбудить"
+
+msgid "TALK_WOKEN_AGAIN"
+msgstr "Опять вы. Дайте поспать-то."
+
+msgid "TALK_AGAIN"
+msgstr "Ну, чего ещё?"
+
+msgid "ASK_HOME"
+msgstr "Вы тут живёте?"
+
+msgid "TALK_HOME"
+msgstr "Третью зиму. Наверху минус двадцать, а тут всегда плюс восемь. Был дом, да весь вышел."
+
+msgid "ASK_WAY"
+msgstr "А почему вход заложен?"
+
+msgid "TALK_WAY"
+msgstr "Так город и заложил, лет десять назад. Чтоб такие, как вы, не лазили. А аварийный выход заделать забыли."
+
+msgid "ASK_LIGHT"
+msgstr "Тут свет вообще включается?"
+
+msgid "TALK_LIGHT"
+msgstr "Щит за моей стенкой, в дизельной. Кабель живой, я проверял. Только предохранителей двух нет, я их вынул и убрал."
+
+msgid "ASK_FUSE"
+msgstr "А куда убрали?"
+
+msgid "ASK_DOOR"
+msgstr "Что за синей дверью?"
+
+msgid "TALK_DOOR"
+msgstr "Четвёртый отсек. Его на плане нет, сами гляньте. Я с неё штурвал снял, как въехал. Спокойнее так."
+
+msgid "ASK_WHEEL"
+msgstr "А штурвал где?"
+
+msgid "ASK_ALONE"
+msgstr "Вы тут один?"
+
+msgid "TALK_ALONE"
+msgstr "Один. Собака ещё заходит. А кашляем иногда вдвоём."
+
+msgid "ASK_NIGHT"
+msgstr "Ночью тут что-нибудь бывает?"
+
+msgid "TALK_NIGHT"
+msgstr "Телефон на пульте звонит. А провод я сам на медь срезал, в первый год ещё. Трубку не беру."
+
+msgid "ASK_LOOT"
+msgstr "Тут осталось что-нибудь ценное?"
+
+msgid "TALK_LOOT"
+msgstr "Железо давно вынесли. Вы по ящикам смотрите: на пульте, в медпункте. Военные приборы на барахолке берут."
+
+msgid "TALK_AT_SUITCASE"
+msgstr "В чемодан чей-то сунул, тут, через проход от меня."
+
+msgid "TALK_AT_CABINET"
+msgstr "В медпункте, в белом шкафчике на стене."
+
+msgid "TALK_AT_DRAWER"
+msgstr "На пульте, где телефон. В столе, в ящике."
+
+msgid "TALK_AT_CRATE"
+msgstr "На складе, в длинном зелёном ящике. Крышка тяжёлая."
+
+msgid "TALK_AT_HYDRANT"
+msgstr "В коридоре, в красном пожарном шкафу, за рукавом."
+
+msgid "TALK_AT_TOOLBOX"
+msgstr "В дизельной, в ящике с ключами."
+
+msgid "TALK_STEPPED"
+msgstr "Э! Ты по мне-то не ходи!"
+
+msgid "TALK_HIT"
+msgstr "Ай! Ты чего кидаешься?"
+
+msgid "TALK_LOUD"
+msgstr "Да не ори ты. Не глухой."
+
+msgid "HINT_CROUCH"
+msgstr "Ctrl   пригнуться"
+
+msgid "WORK_OPEN"
+msgstr "E   открыть дверь"
+
+msgid "WORK_SHUT"
+msgstr "E   закрыть дверь"
+
+msgid "WORK_BELT"
+msgstr "E   надеть ремень"
+
+msgid "WORK_NO_BELT"
+msgstr "На насосе нет ремня"
+
+msgid "WORK_NO_POWER"
+msgstr "Нет тока"
+
+msgid "WORK_PUMP"
+msgstr "E   включить насос"
+
+msgid "WORK_FILM_NONE"
+msgstr "Проектор пустой"
+
+msgid "WORK_FILM"
+msgstr "E   заправить плёнку"
+
+msgid "WORK_FRAME"
+msgstr "E   следующий кадр"
+
+msgid "WORK_FILM_OUT"
+msgstr "E   вынуть плёнку"
+
+msgid "WORK_SIREN"
+msgstr "E   крутить сирену"
+
+msgid "WORK_TAG"
+msgstr "E   повесить жетон № 17"
+
+msgid "WORK_RACK"
+msgstr "E   щёлкнуть тумблером"
+
+msgid "WORK_BAG"
+msgstr "E   толкнуть"
+
+msgid "WORK_COAT"
+msgstr "E   проверить карманы"
+
+msgid "WORK_HOWL"
+msgstr "[воет сирена]"
+
+msgid "WORK_ECHO"
+msgstr "[снизу отвечает сирена]"
+
+msgid "EVENT_DRAFT"
+msgstr "[хлопнула дверь]"
+
+msgid "EVENT_DISHES"
+msgstr "[звякнули миски]"
+
+msgid "EVENT_SPLASH"
+msgstr "[шаги по воде]"
+
+msgid "HINT_DEEP"
+msgstr "Дальше вода по грудь"
+
+msgid "WAKE_SIREN"
+msgstr "Спящего разбудила сирена"
+
+msgid "LOOT_BELT"
+msgstr "Приводной ремень"
+
+msgid "LOOT_TAG"
+msgstr "Жетон № 17"
+
+msgid "LOOT_PHOTO"
+msgstr "Снимок бригады, 1962"
+
+msgid "LOOT_MASK"
+msgstr "Противогаз с трубкой"
+
+msgid "LOOT_CAMERA"
+msgstr "Кинокамера"
+
+msgid "LOOT_THERMOS"
+msgstr "Термос"
+
+msgid "LOOT_TIN"
+msgstr "Тушёнка, 1984 год"
+
+msgid "TRIP_TAG"
+msgstr "Жетон № 17 на доске. Поднялись все."
+
+msgid "TRIP_FLOOD"
+msgstr "Нижний ярус остался под водой"
+
+msgid "TRIP_SAVED"
+msgstr "Накоплено"
+
+msgid "GEAR_TITLE"
+msgstr "Снаряжение"
+
+msgid "GEAR_CASH"
+msgstr "Накоплено с барахолки: %d ₽"
+
+msgid "GEAR_TORCH"
+msgstr "Мощный фонарь"
+
+msgid "GEAR_TORCH_HELP"
+msgstr "Светит дальше и ярче"
+
+msgid "GEAR_BOOTS"
+msgstr "Кеды на мягкой подошве"
+
+msgid "GEAR_BOOTS_HELP"
+msgstr "Шаги почти не слышно"
+
+msgid "GEAR_PACK"
+msgstr "Большой рюкзак"
+
+msgid "GEAR_PACK_HELP"
+msgstr "12 мест вместо 8"
+
+msgid "GEAR_BUY"
+msgstr "Купить за %d ₽"
+
+msgid "GEAR_HAVE"
+msgstr "Есть"
+
+msgid "GEAR_POOR"
+msgstr "Нужно %d ₽"
+
+msgid "NOTE_MAP"
+msgstr " "
+
+msgid "NOTE_MAP_HINT"
+msgstr "M   план с собой"
+
+msgid "NOTE_CLASS"
+msgstr "Показала плёнку девятому «А».\n\nВ паспорте семь кадров, пересчитала по коробке. На экране их восемь. Последний я раньше не видела.\n\nДети смеялись, пока не узнали класс.\n\nБольше эту плёнку не заказывать."
+
+msgid "NOTE_BERTH"
+msgstr "Мама, у нас тут нормально. Спим в два этажа, я наверху. Кормят гречкой.\n\nПодо мной место пустое, а ночью там кто-то ворочается. Я спросил, кто это. Он говорит: Лёня. У нас в отряде Лёни нет.\n\nЗавтра домой. Встречай после обеда.\n\nЮра"
+
+msgid "NOTE_GYM"
+msgstr "ЗАЛ «ПОДВАЛ»\n\n1. Блины на место.\n2. Сменка у каждого.\n3. Взнос до пятого числа.\n4. После десяти вечера никого.\n\nручкой:\nСань, кто у нас по ночам жмёт? Утром на штанге сто сорок. У нас столько никто не берёт."
+
+msgid "NOTE_MENU"
+msgstr "РАСКЛАДКА НА УЧЕНИЯ\n18–20 октября, 16 чел.\n\nКаша гречневая   16\nТушёнка, банок   8\nХлеб, буханок   6\nЧай, кружек   16\n\nот руки:\nпо факту съедено 17, и миска стоит немытая\n\nПовар Лукина"
+
+msgid "NOTE_RADIO"
+msgstr "РАДИОУЗЕЛ. 19 октября\n\n09:00  Проверка ручной сирены. Норма.\n09:02  Ответная сирена, слабо, снизу. Второй сирены в убежище нет.\n09:05  Повторил. Ответила сразу.\n09:06  Больше не кручу.\n\nГусев"
+
+msgid "NOTE_PUMP"
+msgstr "НАСОСНАЯ\n\n14.08.87  Ремень новый. Нижний ярус сухой.\n29.08.87  Ночью насос встал. Вода поднялась до потолка за час.\n01.09.87  Откачал. Стучат по трубе снизу. Спускался, никого.\n02.09.87  Ремень снял и спрятал. Пусть лучше стоит вода.\n\nМишин"
+
+msgid "NOTE_ACT"
+msgstr "АКТ\n14 ноября 1962 г.\n\nНа бетонирование нижнего яруса вышли по жетонам семнадцать человек. В 22:40 пошла вода, людей подняли.\n\nЖетонов на доске шестнадцать. Не сдан № 17: Сухов Лёня, шестнадцать лет, из училища. Куртка осталась на крючке.\n\nИскали трое суток. Не нашли.\n\nЖетон на доску не вешать, пока не поднимется сам."
+
+msgid "ASK_DOWN"
+msgstr "А внизу, где лестница, что?"
+
+msgid "ASK_BELT"
+msgstr "А ремень где?"
+
+msgid "ASK_BOARD"
+msgstr "Что за доска с жетонами на входе?"
+
+msgid "TALK_DOWN"
+msgstr "Второй ярус. Под водой стоит. Насос целый, только ремня на нём нет. И тока."
+
+msgid "TALK_BOARD"
+msgstr "С завода доска. Пришёл — взял жетон, ушёл — повесил. А семнадцатый так и не повесили."
+
+msgid "TALK_AT_LOCKER"
+msgstr "В качалке, в железном шкафчике."
+
+msgid "TALK_AT_CUPBOARD"
+msgstr "В учебном классе, в деревянном шкафу."
+
+msgid "TALK_AT_BAG"
+msgstr "В пятом отсеке, где нары рядами. Там чемодан на полу."
+
+msgid "TALK_AT_RATION"
+msgstr "В кладовой за столовой, в зелёном ящике."
+
+msgid "TALK_AT_BUFFET"
+msgstr "В столовой, в белой тумбе под кастрюлей."
+
+msgid "TALK_AT_SIGNALS"
+msgstr "В радиоузле, в ящике у двери."
+
+msgid "TALK_SIREN"
+msgstr "Вы что там, войну объявили? Чуть сердце не встало."
+
+msgid "BOY_NAME_0"
+msgstr "Паша"
+
+msgid "BOY_NAME_1"
+msgstr "Лёха"
+
+msgid "BOY_NAME_2"
+msgstr "Дима"
+
+msgid "BOY_NAME_3"
+msgstr "Саня"
+
+msgid "BOY_CALL"
+msgstr "Так, рассчитайсь!"
+
+msgid "BOY_NUM_1"
+msgstr "Первый!"
+
+msgid "BOY_NUM_2"
+msgstr "Второй!"
+
+msgid "BOY_NUM_3"
+msgstr "Третий!"
+
+msgid "BOY_NUM_4"
+msgstr "Четвёртый!"
+
+msgid "BOY_NUM_5"
+msgstr "Пятый."
+
+msgid "BOY_WHO"
+msgstr "Э, ты кто?"
+
+msgid "BOY_ME"
+msgstr "Да я это, я. Фонарь убери."
+
+msgid "BOY_GONE"
+msgstr "Ни фига себе. Куда он делся?"
+
+msgid "BOY_OOPS"
+msgstr "Блин. Это же наш был."
+
+msgid "BOY_HEAVY"
+msgstr "Тяжёлый, блин. Берись с той стороны."
+
+msgid "BOY_LIGHT"
+msgstr "О, свет дали!"
+
+msgid "BOY_HEARD"
+msgstr "Тихо. Слышал?"
+
+msgid "BOY_DOOR"
+msgstr "Не, я первый не пойду."
+
+msgid "BOY_COLD"
+msgstr "Фу, сыростью несёт."
+
+msgid "BOY_FIND"
+msgstr "О, за это нормально дадут."
+
+msgid "BOY_BELOW"
+msgstr "Воду откачали. Кто первый вниз?"
+
+msgid "BOY_UP"
+msgstr "Ну чё, все вылезли?"
+
+msgid "ASK_COUNT"
+msgstr "А мы тут одни ходим?"
+
+msgid "TALK_COUNT_SAME"
+msgstr "Сколько зашло, столько и топает. Пока."
+
+msgid "TALK_COUNT_MORE"
+msgstr "Вас зашло сколько? Вот. А топает на одного больше. Пересчитайтесь."
+
+msgid "ASK_WHO"
+msgstr "      Q   «ты кто?»"
+
+msgid "WHO_YOU"
+msgstr "Ты %s.      R   перекличка"
+
+msgid "HINT_SHINE"
+msgstr "Светите на него вдвоём"
+
+msgid "LOST_ALONE"
+msgstr "Темно. Рядом никого."
+
+msgid "LOST_LEFT"
+msgstr "Ты остался внизу с прошлого раза"
+
+msgid "LOST_FETCH"
+msgstr "Один из вас остался внизу. Заберите его."
+
+msgid "HAUL_TAKE"
+msgstr "E   взяться: %s"
+
+msgid "HAUL_HELP"
+msgstr "E   помочь нести: %s"
+
+msgid "HAUL_ALONE"
+msgstr "Одному тяжело      E   поставить"
+
+msgid "HAUL_DOWN"
+msgstr "E   поставить"
+
+msgid "WORK_TAKE"
+msgstr "E   взять жетон № %d"
+
+msgid "WORK_RETURN"
+msgstr "E   повесить жетон № %d"
+
+msgid "LOOT_RECEIVER"
+msgstr "Армейский приёмник"
+
+msgid "LOOT_COIL"
+msgstr "Бухта медного кабеля"
+
+msgid "LOOT_WATCH"
+msgstr "Наручные часы, 1961"
+
+msgid "SET_BARKS"
+msgstr "Реплики ребят"
+
+msgid "TRIP_LEFT"
+msgstr "%s остался внизу.\nНаверх вышел не он."
+
+msgid "TRIP_LED"
+msgstr "Лишнего нашли. Домой идут только свои."

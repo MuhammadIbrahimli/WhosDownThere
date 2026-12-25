@@ -2,16 +2,247 @@
 
 [ext_resource type="PackedScene" path="res://scenes/rooms/bunks.tscn" id="1_room"]
 [ext_resource type="Script" path="res://scripts/ui/mic_hud.gd" id="2_hud"]
+[ext_resource type="Script" path="res://scripts/net/session.gd" id="3_session"]
+[ext_resource type="PackedScene" path="res://scenes/ui/session_menu.tscn" id="4_menu"]
+[ext_resource type="PackedScene" path="res://scenes/items/case.tscn" id="5_case"]
+[ext_resource type="PackedScene" path="res://scenes/encounters/sleeper.tscn" id="6_sleep"]
+
+[ext_resource type="Script" path="res://scripts/rooms/route.gd" id="7_route"]
+
+[ext_resource type="Script" path="res://scripts/systems/expedition.gd" id="exp"]
+[ext_resource type="Script" path="res://scripts/ui/summary.gd" id="summary"]
+[ext_resource type="Script" path="res://scripts/ui/backpack.gd" id="backpack"]
+[ext_resource type="Script" path="res://scripts/ui/dialogue_panel.gd" id="dialogue"]
+[ext_resource type="Resource" path="res://data/items/radio.tres" id="radio"]
+[ext_resource type="Resource" path="res://data/items/meter.tres" id="meter"]
+[ext_resource type="Resource" path="res://data/items/film.tres" id="film"]
+[ext_resource type="Resource" path="res://data/items/recorder.tres" id="recorder"]
+[ext_resource type="Resource" path="res://data/items/battery.tres" id="battery"]
+
+[ext_resource type="Script" path="res://scripts/rooms/yard.gd" id="yard"]
+[ext_resource type="Script" path="res://scripts/rooms/annex.gd" id="annex"]
+[ext_resource type="Script" path="res://scripts/rooms/things.gd" id="things"]
+[ext_resource type="Script" path="res://scripts/rooms/west.gd" id="west"]
+[ext_resource type="Script" path="res://scripts/rooms/works.gd" id="works"]
+[ext_resource type="Script" path="res://scripts/rooms/east.gd" id="east"]
+[ext_resource type="Script" path="res://scripts/rooms/depth.gd" id="depth"]
+[ext_resource type="Resource" path="res://data/items/fuse.tres" id="fuse"]
+[ext_resource type="Resource" path="res://data/items/wheel.tres" id="wheel"]
+[ext_resource type="Resource" path="res://data/items/dosimeter.tres" id="dosimeter"]
+[ext_resource type="Resource" path="res://data/items/badge.tres" id="badge"]
+[ext_resource type="Resource" path="res://data/items/belt.tres" id="belt"]
+[ext_resource type="Resource" path="res://data/items/tag.tres" id="tag"]
+[ext_resource type="Resource" path="res://data/items/photo.tres" id="photo"]
+[ext_resource type="Resource" path="res://data/items/mask.tres" id="mask"]
+[ext_resource type="Resource" path="res://data/items/camera.tres" id="camera"]
+[ext_resource type="Resource" path="res://data/items/thermos.tres" id="thermos"]
+[ext_resource type="Resource" path="res://data/items/tin.tres" id="tin"]
+[ext_resource type="Resource" path="res://data/items/journal.tres" id="journal"]
+[ext_resource type="Script" path="res://scripts/rooms/atmosphere.gd" id="air"]
+[ext_resource type="Script" path="res://scripts/ui/overlay.gd" id="lens"]
+[ext_resource type="Script" path="res://scripts/ui/menu_stage.gd" id="stage"]
+[ext_resource type="Script" path="res://scripts/audio/soundscape.gd" id="sounds"]
+[ext_resource type="Script" path="res://scripts/rooms/notes.gd" id="notes"]
+[ext_resource type="Script" path="res://scripts/encounters/extra.gd" id="extra"]
+[ext_resource type="Script" path="res://scripts/audio/boys.gd" id="boys"]
+[ext_resource type="Script" path="res://scripts/items/haul.gd" id="haul"]
+[ext_resource type="Resource" path="res://data/items/watch.tres" id="watch"]
+
+[sub_resource type="SceneReplicationConfig" id="Trip"]
+properties/0/path = NodePath(".:departed")
+properties/0/replication_mode = 1
 
 [node name="Main" type="Node3D"]
+script = ExtResource("3_session")
 
 [node name="Bunks" parent="." instance=ExtResource("1_room")]
 
+[node name="Route" type="Node3D" parent="."]
+script = ExtResource("7_route")
+
+[node name="Annex" type="Node3D" parent="."]
+script = ExtResource("annex")
+
+[node name="West" type="Node3D" parent="."]
+script = ExtResource("west")
+
+[node name="East" type="Node3D" parent="."]
+script = ExtResource("east")
+
+[node name="Depth" type="Node3D" parent="."]
+script = ExtResource("depth")
+
+[node name="Yard" type="Node3D" parent="."]
+script = ExtResource("yard")
+
+[node name="Things" type="Node3D" parent="."]
+script = ExtResource("things")
+
+[node name="Works" type="Node3D" parent="."]
+script = ExtResource("works")
+
+[node name="Atmosphere" type="WorldEnvironment" parent="."]
+script = ExtResource("air")
+
 [node name="PreviewCamera" type="Camera3D" parent="."]
-position = Vector3(-1.65, 1.65, 4.4)
-rotation_degrees = Vector3(-5, -11, 0)
+position = Vector3(1.6, 5.75, 49.6)
+rotation_degrees = Vector3(-10, 14, 0)
 current = true
 fov = 78
+
+[node name="Players" type="Node3D" parent="."]
+
+[node name="Soundscape" type="Node3D" parent="."]
+script = ExtResource("sounds")
+
+[node name="Notes" type="Node3D" parent="."]
+script = ExtResource("notes")
+
+[node name="MenuStage" type="Node3D" parent="."]
+script = ExtResource("stage")
+
+[node name="Lens" type="CanvasLayer" parent="."]
+script = ExtResource("lens")
+
+[node name="Case" parent="." instance=ExtResource("5_case")]
+position = Vector3(5.2, 0.081, 20.9)
+
+[node name="Boys" type="Node3D" parent="."]
+script = ExtResource("boys")
+
+[node name="Extra" type="Node3D" parent="."]
+script = ExtResource("extra")
+
+[node name="Haul" type="Node3D" parent="."]
+script = ExtResource("haul")
+
+[node name="NoiseSystem" parent="." instance=ExtResource("6_sleep")]
+
+[node name="battery" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("battery")
+reserved = true
+
+[node name="radio" parent="." instance=ExtResource("5_case")]
+position = Vector3(5.66, 0.88, 16.2)
+definition = ExtResource("radio")
+
+[node name="meter" parent="." instance=ExtResource("5_case")]
+position = Vector3(2.95, 0.081, -7.1)
+definition = ExtResource("meter")
+
+[node name="film" parent="." instance=ExtResource("5_case")]
+position = Vector3(3.9, 0.081, 14.75)
+definition = ExtResource("film")
+
+[node name="recorder" parent="." instance=ExtResource("5_case")]
+position = Vector3(10.5, 0.87, 18.5)
+definition = ExtResource("recorder")
+
+[node name="fuse_a" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("fuse")
+reserved = true
+
+[node name="fuse_b" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("fuse")
+reserved = true
+
+[node name="wheel" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("wheel")
+reserved = true
+
+[node name="dosimeter" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("dosimeter")
+reserved = true
+
+[node name="badge" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("badge")
+reserved = true
+
+[node name="belt" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("belt")
+reserved = true
+
+[node name="tag" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("tag")
+reserved = true
+
+[node name="watch" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("watch")
+reserved = true
+
+[node name="photo" parent="." instance=ExtResource("5_case")]
+position = Vector3(-4.3, -2.565, -13.45)
+definition = ExtResource("photo")
+
+[node name="mask" parent="." instance=ExtResource("5_case")]
+position = Vector3(-7.64, 0.536, 26.3)
+definition = ExtResource("mask")
+
+[node name="camera" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("camera")
+reserved = true
+
+[node name="thermos" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("thermos")
+reserved = true
+
+[node name="tin" parent="." instance=ExtResource("5_case")]
+definition = ExtResource("tin")
+reserved = true
+
+[node name="journal" parent="." instance=ExtResource("5_case")]
+position = Vector3(-6.18, 0.86, 26.0)
+definition = ExtResource("journal")
+
+[node name="Expedition" type="Node" parent="."]
+script = ExtResource("exp")
+
+[node name="Sync" type="MultiplayerSynchronizer" parent="Expedition"]
+replication_config = SubResource("Trip")
+
+[node name="Summary" type="CanvasLayer" parent="."]
+layer = 9
+visible = false
+script = ExtResource("summary")
+
+[node name="Interaction" type="CanvasLayer" parent="."]
+
+[node name="Dialogue" type="VBoxContainer" parent="Interaction"]
+script = ExtResource("dialogue")
+visible = false
+
+[node name="Dot" type="ColorRect" parent="Interaction"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 1.0
+offset_bottom = 1.0
+mouse_filter = 2
+color = Color(1, 1, 1, 0.6)
+
+[node name="Hint" type="Label" parent="Interaction"]
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_right = 300.0
+offset_top = -65.0
+offset_bottom = -24.0
+horizontal_alignment = 1
+theme_override_constants/outline_size = 5
+
+[node name="Backpack" type="CanvasLayer" parent="."]
+script = ExtResource("backpack")
+
+[node name="Spawner" type="MultiplayerSpawner" parent="."]
+spawn_path = NodePath("../Players")
+spawn_limit = 4
+
+[node name="SessionMenu" parent="." instance=ExtResource("4_menu")]
 
 [node name="MicHUD" type="CanvasLayer" parent="."]
 script = ExtResource("2_hud")

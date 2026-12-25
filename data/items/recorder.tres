@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/items/item_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "LOOT_RECORDER"
+price = 1100
+tint = Color(0.588, 0.239, 0.184, 1)

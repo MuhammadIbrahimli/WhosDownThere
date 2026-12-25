@@ -1,0 +1,853 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "EVENT_SLAM"
+msgstr "[a locker door slams]"
+
+msgid "EVENT_CUP"
+msgstr "[a mug falls]"
+
+msgid "LOOT_BATTERY"
+msgstr "Battery"
+
+msgid "TALK_START"
+msgstr "E   Talk"
+
+msgid "TALK_TEAM"
+msgstr "— %s"
+
+msgid "TALK_WOKEN"
+msgstr "Eh? Who… Oh, just boys. What time is it, anyway?"
+
+msgid "TALK_HELLO"
+msgstr "Oh, visitors. From the school, are you? Got in through the grille?"
+
+msgid "ASK_FOOD"
+msgstr "We brought you some bread."
+
+msgid "ASK_BYE"
+msgstr "Right, we'll be off."
+
+msgid "ASK_YES"
+msgstr "Here you go. Thanks for the battery."
+
+msgid "ASK_CANCEL"
+msgstr "No, we don't need a battery."
+
+msgid "TALK_OFFER"
+msgstr "Now that's kind. Want a battery? No use to me."
+
+msgid "TALK_TRADED"
+msgstr "Thanks, kid. Still fresh, would you believe it."
+
+msgid "TALK_FULL"
+msgstr "Your backpack's stuffed. Come back when there's room."
+
+msgid "TALK_CANCEL"
+msgstr "Well, suit yourselves."
+
+msgid "TALK_BYE"
+msgstr "Off you go. Do they know at home where you are? Thought not."
+
+msgid "TALK_UPSET"
+msgstr "Right, that's enough. I'm asleep."
+
+msgid "NET_PROMPT"
+msgstr " "
+
+msgid "NET_ADDRESS"
+msgstr "Host IP"
+
+msgid "NET_HOST"
+msgstr "Host for friends"
+
+msgid "NET_JOIN"
+msgstr "Connect to this IP"
+
+msgid "NET_LEAVE"
+msgstr "Leave to menu"
+
+msgid "NET_RESUME"
+msgstr "Resume"
+
+msgid "NET_CONNECTING"
+msgstr "Connecting…"
+
+msgid "NET_FAILED"
+msgstr "Could not connect. Check the IP: your friend must be hosting."
+
+msgid "NET_HOST_ERROR"
+msgstr "Could not host. Check UDP port 7000."
+
+msgid "NET_LOST"
+msgstr "Host disconnected"
+
+msgid "NET_CONTROLS"
+msgstr "Paused"
+
+msgid "CASE_TAKE"
+msgstr "E — Pick up case"
+
+msgid "CASE_DROP"
+msgstr "G — Throw case"
+
+msgid "CASE_LIGHT"
+msgstr "F   Torch"
+
+msgid "FOOD_DROP"
+msgstr "G   Leave the bread"
+
+msgid "DOG_BREATH"
+msgstr "[panting]"
+
+msgid "HUMAN_SNORE"
+msgstr "[steady snoring]"
+
+msgid "SLEEP_RUSTLE"
+msgstr "[fabric rustles]"
+
+msgid "DOG_FAST"
+msgstr "[faster panting]"
+
+msgid "HUMAN_GRUNT"
+msgstr "[sleepy murmur]"
+
+msgid "DOG_BARK"
+msgstr "[barking]"
+
+msgid "HUMAN_AWAKE"
+msgstr "[annoyed grunt]"
+
+msgid "HUMAN_ALARM"
+msgstr "Hey… Who's that?"
+
+msgid "SWITCH_LANGUAGE"
+msgstr "Русский"
+
+msgid "ROOM_ENTRY"
+msgstr "ENTRY"
+
+msgid "ROOM_CORRIDOR"
+msgstr "CORRIDOR"
+
+msgid "ROOM_STORAGE"
+msgstr "STORAGE"
+
+msgid "ROOM_BUNKS"
+msgstr "BUNKS"
+
+msgid "SHELTER"
+msgstr "SHELTER  No. 12"
+
+msgid "EXIT_UP"
+msgstr "EXIT  ↑"
+
+msgid "PIPE_RATTLE"
+msgstr "[low rattling hum]"
+
+msgid "DOG_WHINE"
+msgstr "[soft whimper]"
+
+msgid "LOOT_CASE"
+msgstr "Small suitcase"
+
+msgid "LOOT_METER"
+msgstr "Old test meter"
+
+msgid "LOOT_RADIO"
+msgstr "Radio set"
+
+msgid "LOOT_FILM"
+msgstr "Filmstrips"
+
+msgid "LOOT_RECORDER"
+msgstr "Cassette player"
+
+msgid "CASH"
+msgstr "%d RUB"
+
+msgid "TRIP_REPORT"
+msgstr "What you carried out"
+
+msgid "TRIP_EMPTY"
+msgstr "Came back empty-handed"
+
+msgid "TRIP_TOTAL"
+msgstr "The flea market will pay"
+
+msgid "TRIP_AGAIN"
+msgstr "Go again"
+
+msgid "TRIP_WAIT"
+msgstr "The host decides what's next"
+
+msgid "TRIP_GO"
+msgstr "The way down is in the booth with the grille"
+
+msgid "TRIP_RETURN"
+msgstr "Waiting for the others"
+
+msgid "TRIP_HOST"
+msgstr "Everyone is up"
+
+msgid "TRIP_FINISH"
+msgstr "E   Head home"
+
+msgid "BAG_FULL"
+msgstr "The backpack is full"
+
+msgid "LOOT_TAKE"
+msgstr "E   %s"
+
+msgid "LOOT_DROP"
+msgstr "G — drop   %s"
+
+msgid "WAKE_VOICE"
+msgstr "A voice woke the sleeper"
+
+msgid "WAKE_RUN"
+msgstr "Running woke the sleeper"
+
+msgid "WAKE_STEP"
+msgstr "Footsteps woke the sleeper"
+
+msgid "WAKE_DROP"
+msgstr "A falling item woke the sleeper"
+
+msgid "GAME_TITLE"
+msgstr "WHO'S DOWN THERE?"
+
+msgid "GAME_TAGLINE"
+msgstr "Four went down. Five are walking back."
+
+msgid "MENU_SOLO"
+msgstr "Go alone"
+
+msgid "MENU_FRIEND"
+msgstr "Join a friend"
+
+msgid "MENU_SETTINGS"
+msgstr "Settings"
+
+msgid "MENU_QUIT"
+msgstr "Quit"
+
+msgid "SET_PICTURE"
+msgstr "Picture"
+
+msgid "SET_CONTROL"
+msgstr "Controls"
+
+msgid "SET_SOUND"
+msgstr "Sound"
+
+msgid "SET_MIC"
+msgstr "Microphone"
+
+msgid "SET_DONE"
+msgstr "Done"
+
+msgid "SET_QUALITY"
+msgstr "Graphics quality"
+
+msgid "QUALITY_LOW"
+msgstr "Low"
+
+msgid "QUALITY_MEDIUM"
+msgstr "Medium"
+
+msgid "QUALITY_HIGH"
+msgstr "High"
+
+msgid "SET_BRIGHTNESS"
+msgstr "Brightness"
+
+msgid "SET_FOV"
+msgstr "Field of view"
+
+msgid "SET_FULLSCREEN"
+msgstr "Fullscreen"
+
+msgid "SET_VSYNC"
+msgstr "V-sync"
+
+msgid "SET_HEAD_BOB"
+msgstr "Head bob"
+
+msgid "SET_SHOW_FPS"
+msgstr "Show FPS"
+
+msgid "SET_MOUSE"
+msgstr "Mouse sensitivity"
+
+msgid "SET_INVERT"
+msgstr "Invert vertical look"
+
+msgid "SET_MASTER"
+msgstr "Master volume"
+
+msgid "SET_WORLD"
+msgstr "World sounds"
+
+msgid "SET_VOICE"
+msgstr "Friends' voices"
+
+msgid "SET_SUBTITLES"
+msgstr "Sound captions"
+
+msgid "SET_MIC_GAIN"
+msgstr "Microphone sensitivity"
+
+msgid "SET_MIC_METER"
+msgstr "Show how loud I am"
+
+msgid "SET_KEYS"
+msgstr "WASD   walk\nShift   run\nCtrl   crouch\nE   open, take, talk\nTab   backpack\nM   shelter plan\nG   put down the last thing\nF   torch\nR   count off\nQ   \"Who are you?\"\nV   talk to friends"
+
+msgid "INTRO_TITLE"
+msgstr "Microphone"
+
+msgid "INTRO_TEXT"
+msgstr "They say there's somebody down there. With good ears."
+
+msgid "INTRO_NEXT"
+msgstr "Next"
+
+msgid "NOTE_READ"
+msgstr "E   Read"
+
+msgid "NOTE_COUNT"
+msgstr "Papers read: %d of %d"
+
+msgid "NOTE_PLAN"
+msgstr "9B, tomorrow\n\n1. torch (check it!!)\n2. bread for the old man\n3. batteries\n4. old trainers, there's water\n\nThe main way in is bricked up, go through the booth with the grille. There's a switch room at the bottom. Lyokha says the lights still work if you find the fuses. And there's another floor below, only it's flooded.\nThe old man's all right. Don't pet the dog.\n\nmeet at 18:00 behind the garages, tell mum you're at Lyokha's"
+
+msgid "NOTE_LOG"
+msgstr "INSPECTION LOG, shelter No. 12\n\n04.03.86  Dry. Krylov\n18.10.86  Drill, two days and nights. Krylov\n20.10.86  Brick up compartment No. 4. Take it off the plan. Krylov\n02.09.87  Pump out of order. Krylov\n19.01.89  Dry. Brickwork in No. 4 intact. Krylov\n08.10.91  Brickwork taken down. The bricks lie on our side. Krylov"
+
+msgid "NOTE_KNOCK"
+msgstr "Whoever reads this: don't knock on the blue door.\n\nWe knocked. Something knocked back.\n\n14 February, five of us from School No. 7"
+
+msgid "NOTE_STOCK"
+msgstr "CIVIL DEFENCE STORE\n\nMugs issued for the drill: 16.\nMugs returned: 17.\nThe extra one is black, not our pattern. Left it in No. 4.\n\nStorekeeper Syomin"
+
+msgid "NOTE_LIST"
+msgstr "COMPARTMENT No. 3. Drill, seating list\n\nPlaces: 16. Taken: 16.\n\nAdded below: at night somebody walks between the bunks and sits on the edge. Everyone is lying in place, I shone the torch."
+
+msgid "NOTE_ROLL"
+msgstr "CONTROL POST. Duty log, drill\n\n18.10  20:00  Doors shut. 16 people inside.\n18.10  21:00  Roll call. 17 answered.\n18.10  21:10  Repeated. 17.\n18.10  21:20  By surname, face to face. 16.\n19.10  02:40  Phone call from compartment No. 4. Silence. There is no phone in No. 4.\n19.10  03:00  We've stopped counting."
+
+msgid "NOTE_MEDIC"
+msgstr "First aid, 19 October\n\nTook everyone's temperature in the dark, by torchlight. All 98.6.\n\nThe last one had hands like ice. I asked his surname and he laughed. Put him down as number seventeen.\n\nIn the morning I looked: I have sixteen thermometers, and none is missing."
+
+msgid "NOTE_POWER"
+msgstr "SWITCHING ON\n\n1. Check the fuses: 3 pcs.\n2. Knife switch up.\n3. Lamp lit: power is on.\n\nin pencil:\nsomebody has pulled two of them again and stuffed them in boxes round the place. Third time this month. And I'd locked it!  Mishin"
+
+msgid "NOTE_LAST"
+msgstr "Sixteen of us came down.\n\nHe answers when we count. Each time in somebody's voice.\n\nHe isn't wicked. He just wants to go up with everyone else. That's why they bricked the door.\n\nIf you open it, don't count yourselves on the way out."
+
+msgid "TRIP_DOWN"
+msgstr "Went down"
+
+msgid "TRIP_UP"
+msgstr "Came up"
+
+msgid "TRIP_EXTRA"
+msgstr "You counted heads by the garages. Then once more."
+
+msgid "TRIP_DARK"
+msgstr "You never got the lights on"
+
+msgid "TRIP_DOOR"
+msgstr "The blue door stayed shut"
+
+msgid "BAG_TITLE"
+msgstr "Backpack   %d / %d"
+
+msgid "BAG_EMPTY"
+msgstr "Empty"
+
+msgid "BAG_HELP"
+msgstr "Click a thing to put it down"
+
+msgid "BAG_ITEM"
+msgstr "%s,  %d ₽"
+
+msgid "WAKE_TOUCH"
+msgstr "Somebody shook the sleeper awake"
+
+msgid "LOOT_FUSE"
+msgstr "Fuse"
+
+msgid "LOOT_WHEEL"
+msgstr "Door handwheel"
+
+msgid "LOOT_DOSIMETER"
+msgstr "Dosimeter in a case"
+
+msgid "LOOT_BADGE"
+msgstr "GTO sports badge"
+
+msgid "LOOT_JOURNAL"
+msgstr "Log of compartment No. 4"
+
+msgid "THING_CRAWL"
+msgstr "E   Climb down"
+
+msgid "THING_CLIMB"
+msgstr "E   Climb up"
+
+msgid "THING_SWITCH"
+msgstr "E   Throw the switch"
+
+msgid "THING_SWITCH_OFF"
+msgstr "E   Pull the switch down"
+
+msgid "THING_FUSE"
+msgstr "Fuses missing: %d of 2 in place"
+
+msgid "THING_FUSE_PUT"
+msgstr "E   Fit a fuse: %d of 2"
+
+msgid "THING_KNOCK"
+msgstr "E   Knock"
+
+msgid "THING_WHEEL"
+msgstr "E   Fit the handwheel"
+
+msgid "THING_OPEN_DOOR"
+msgstr "E   Turn the wheel"
+
+msgid "THING_PHONE"
+msgstr "E   Lift the receiver"
+
+msgid "THING_FAN"
+msgstr "E   Turn the crank"
+
+msgid "THING_TAP"
+msgstr "E   Turn the tap"
+
+msgid "THING_OPEN"
+msgstr "E   Open"
+
+msgid "THING_ANSWERED"
+msgstr "[a knock from the other side]"
+
+msgid "THING_DEAD_LINE"
+msgstr "[the line is dead]"
+
+msgid "EVENT_RING"
+msgstr "[a telephone rings]"
+
+msgid "EVENT_LINE"
+msgstr "“…seventeen, present…”"
+
+msgid "TALK_WAKE"
+msgstr "E   Wake him"
+
+msgid "TALK_WOKEN_AGAIN"
+msgstr "You again. Let a man sleep."
+
+msgid "TALK_AGAIN"
+msgstr "Well, what else?"
+
+msgid "ASK_HOME"
+msgstr "Do you live here?"
+
+msgid "TALK_HOME"
+msgstr "Third winter. It's twenty below up there and always eight above in here. I had a home once. It's gone."
+
+msgid "ASK_WAY"
+msgstr "Why's the main entrance bricked up?"
+
+msgid "TALK_WAY"
+msgstr "The city did that, ten years back. To keep the likes of you out. They just forgot the emergency exit."
+
+msgid "ASK_LIGHT"
+msgstr "Do the lights work at all?"
+
+msgid "TALK_LIGHT"
+msgstr "The board's behind my wall, in the generator room. The cable's live, I checked. Two fuses are missing, though. I took them out and put them away."
+
+msgid "ASK_FUSE"
+msgstr "Where did you put them?"
+
+msgid "ASK_DOOR"
+msgstr "What's behind the blue door?"
+
+msgid "TALK_DOOR"
+msgstr "Compartment four. It's not on the plan, look for yourselves. I took the wheel off that door when I moved in. I sleep better."
+
+msgid "ASK_WHEEL"
+msgstr "So where's the wheel?"
+
+msgid "ASK_ALONE"
+msgstr "Are you alone here?"
+
+msgid "TALK_ALONE"
+msgstr "Alone. There's a dog that comes by. But some nights there are two of us coughing."
+
+msgid "ASK_NIGHT"
+msgstr "Does anything happen here at night?"
+
+msgid "TALK_NIGHT"
+msgstr "The phone in the control post rings. And I cut that wire myself, for the copper, my first year here. I don't pick up."
+
+msgid "ASK_LOOT"
+msgstr "Is there anything worth taking left?"
+
+msgid "TALK_LOOT"
+msgstr "The scrap went long ago. Look in the drawers and boxes: the control post, the first aid room. The market takes army instruments."
+
+msgid "TALK_AT_SUITCASE"
+msgstr "Stuck it in somebody's suitcase, right here, across the aisle from me."
+
+msgid "TALK_AT_CABINET"
+msgstr "In the first aid room, the white cabinet on the wall."
+
+msgid "TALK_AT_DRAWER"
+msgstr "In the control post, where the phone is. In the desk drawer."
+
+msgid "TALK_AT_CRATE"
+msgstr "In the store, in the long green crate. The lid's heavy."
+
+msgid "TALK_AT_HYDRANT"
+msgstr "In the corridor, in the red fire cabinet, behind the hose."
+
+msgid "TALK_AT_TOOLBOX"
+msgstr "In the generator room, in the box with the spanners."
+
+msgid "TALK_STEPPED"
+msgstr "Oi! I'm not a doormat!"
+
+msgid "TALK_HIT"
+msgstr "Ow! What are you throwing things for?"
+
+msgid "TALK_LOUD"
+msgstr "No need to yell. I'm not deaf."
+
+msgid "HINT_CROUCH"
+msgstr "Ctrl   Crouch"
+
+msgid "WORK_OPEN"
+msgstr "E   Open the door"
+
+msgid "WORK_SHUT"
+msgstr "E   Shut the door"
+
+msgid "WORK_BELT"
+msgstr "E   Fit the belt"
+
+msgid "WORK_NO_BELT"
+msgstr "The pump has no belt"
+
+msgid "WORK_NO_POWER"
+msgstr "No power"
+
+msgid "WORK_PUMP"
+msgstr "E   Start the pump"
+
+msgid "WORK_FILM_NONE"
+msgstr "The projector is empty"
+
+msgid "WORK_FILM"
+msgstr "E   Load the filmstrip"
+
+msgid "WORK_FRAME"
+msgstr "E   Next frame"
+
+msgid "WORK_FILM_OUT"
+msgstr "E   Take the film out"
+
+msgid "WORK_SIREN"
+msgstr "E   Crank the siren"
+
+msgid "WORK_TAG"
+msgstr "E   Hang up tag No. 17"
+
+msgid "WORK_RACK"
+msgstr "E   Flip the switch"
+
+msgid "WORK_BAG"
+msgstr "E   Push"
+
+msgid "WORK_COAT"
+msgstr "E   Check the pockets"
+
+msgid "WORK_HOWL"
+msgstr "[a siren howls]"
+
+msgid "WORK_ECHO"
+msgstr "[a siren answers from below]"
+
+msgid "EVENT_DRAFT"
+msgstr "[a door slams]"
+
+msgid "EVENT_DISHES"
+msgstr "[bowls clink]"
+
+msgid "EVENT_SPLASH"
+msgstr "[steps in water]"
+
+msgid "HINT_DEEP"
+msgstr "Chest-deep water from here"
+
+msgid "WAKE_SIREN"
+msgstr "The siren woke the sleeper"
+
+msgid "LOOT_BELT"
+msgstr "Drive belt"
+
+msgid "LOOT_TAG"
+msgstr "Tag No. 17"
+
+msgid "LOOT_PHOTO"
+msgstr "Photo of the crew, 1962"
+
+msgid "LOOT_MASK"
+msgstr "Gas mask with a hose"
+
+msgid "LOOT_CAMERA"
+msgstr "Cine camera"
+
+msgid "LOOT_THERMOS"
+msgstr "Thermos flask"
+
+msgid "LOOT_TIN"
+msgstr "Tinned stew, 1984"
+
+msgid "TRIP_TAG"
+msgstr "Tag No. 17 is on the board. Everyone came up."
+
+msgid "TRIP_FLOOD"
+msgstr "The lower tier stayed under water"
+
+msgid "TRIP_SAVED"
+msgstr "Saved up"
+
+msgid "GEAR_TITLE"
+msgstr "Gear"
+
+msgid "GEAR_CASH"
+msgstr "Saved from the market: %d ₽"
+
+msgid "GEAR_TORCH"
+msgstr "Stronger torch"
+
+msgid "GEAR_TORCH_HELP"
+msgstr "Reaches farther, burns brighter"
+
+msgid "GEAR_BOOTS"
+msgstr "Soft-soled trainers"
+
+msgid "GEAR_BOOTS_HELP"
+msgstr "Your steps are barely heard"
+
+msgid "GEAR_PACK"
+msgstr "Bigger backpack"
+
+msgid "GEAR_PACK_HELP"
+msgstr "12 slots instead of 8"
+
+msgid "GEAR_BUY"
+msgstr "Buy for %d ₽"
+
+msgid "GEAR_HAVE"
+msgstr "Owned"
+
+msgid "GEAR_POOR"
+msgstr "Costs %d ₽"
+
+msgid "NOTE_MAP"
+msgstr " "
+
+msgid "NOTE_MAP_HINT"
+msgstr "M   Look at the plan again"
+
+msgid "NOTE_CLASS"
+msgstr "Showed the filmstrip to 9A.\n\nThe label says seven frames, I checked it against the box. On the screen there are eight. I had never seen the last one before.\n\nThe children laughed until they recognised the room.\n\nDo not order this film again."
+
+msgid "NOTE_BERTH"
+msgstr "Mum, it's all right here. The bunks have two levels, I'm on top. They feed us buckwheat.\n\nThe place under me is empty, but at night somebody turns over in it. I asked who it was. He said: Lyonya. There's no Lyonya in our group.\n\nHome tomorrow. Meet me after lunch.\n\nYura"
+
+msgid "NOTE_GYM"
+msgstr "THE BASEMENT GYM\n\n1. Put the plates back.\n2. Bring clean shoes.\n3. Dues by the fifth.\n4. Nobody stays after ten at night.\n\nin pen:\nSanya, who lifts here at night? There's a hundred and forty kilos on the bar in the morning. None of us can press that."
+
+msgid "NOTE_MENU"
+msgstr "DRILL RATIONS\n18–20 October, 16 people\n\nBuckwheat, portions   16\nStew, tins   8\nBread, loaves   6\nTea, mugs   16\n\nby hand:\n17 were in fact eaten, and there's a bowl standing unwashed\n\nLukina, cook"
+
+msgid "NOTE_RADIO"
+msgstr "RADIO ROOM. 19 October\n\n09:00  Hand siren tested. In order.\n09:02  A siren answers, faint, from below. The shelter has no second siren.\n09:05  Repeated. It answered at once.\n09:06  I'm not cranking it again.\n\nGusev"
+
+msgid "NOTE_PUMP"
+msgstr "PUMP ROOM\n\n14.08.87  New belt fitted. Lower tier dry.\n29.08.87  The pump stopped at night. The water was up to the ceiling within an hour.\n01.09.87  Pumped out. Somebody is knocking on the pipe down there. Went to look: nobody.\n02.09.87  Took the belt off and hid it. Better let the water stand.\n\nMishin"
+
+msgid "NOTE_ACT"
+msgstr "REPORT\n14 November 1962\n\nSeventeen people signed out tags for concreting the lower tier. At 22:40 the water broke in and the men were brought up.\n\nThere are sixteen tags on the board. No. 17 was not handed in: Lyonya Sukhov, sixteen, from the trade school. His jacket was left on the hook.\n\nWe searched for three days. We did not find him.\n\nLeave the hook empty until he comes up himself."
+
+msgid "ASK_DOWN"
+msgstr "What's down the stairs?"
+
+msgid "ASK_BELT"
+msgstr "Where's the belt, then?"
+
+msgid "ASK_BOARD"
+msgstr "What's that board with the tags by the entrance?"
+
+msgid "TALK_DOWN"
+msgstr "The lower tier. It's flooded. The pump's in one piece, only there's no belt on it. And no power."
+
+msgid "TALK_BOARD"
+msgstr "That's a factory board. You come in, you take your tag. You leave, you hang it back. Seventeen never got hung back."
+
+msgid "TALK_AT_LOCKER"
+msgstr "In the gym, in the steel locker."
+
+msgid "TALK_AT_CUPBOARD"
+msgstr "In the classroom, in the wooden cupboard."
+
+msgid "TALK_AT_BAG"
+msgstr "In compartment five, where the bunks stand in rows. There's a suitcase on the floor."
+
+msgid "TALK_AT_RATION"
+msgstr "In the pantry behind the canteen, in the green crate."
+
+msgid "TALK_AT_BUFFET"
+msgstr "In the canteen, in the white cabinet under the pot."
+
+msgid "TALK_AT_SIGNALS"
+msgstr "In the radio room, in the box by the door."
+
+msgid "TALK_SIREN"
+msgstr "What's that, have you declared war? My heart nearly stopped."
+
+msgid "BOY_NAME_0"
+msgstr "Pasha"
+
+msgid "BOY_NAME_1"
+msgstr "Lyokha"
+
+msgid "BOY_NAME_2"
+msgstr "Dima"
+
+msgid "BOY_NAME_3"
+msgstr "Sanya"
+
+msgid "BOY_CALL"
+msgstr "Right, count off!"
+
+msgid "BOY_NUM_1"
+msgstr "One!"
+
+msgid "BOY_NUM_2"
+msgstr "Two!"
+
+msgid "BOY_NUM_3"
+msgstr "Three!"
+
+msgid "BOY_NUM_4"
+msgstr "Four!"
+
+msgid "BOY_NUM_5"
+msgstr "Five."
+
+msgid "BOY_WHO"
+msgstr "Hey, who are you?"
+
+msgid "BOY_ME"
+msgstr "It's me, all right? Get that torch out of my face."
+
+msgid "BOY_GONE"
+msgstr "No way. Where did he go?"
+
+msgid "BOY_OOPS"
+msgstr "Oh no. That really was him."
+
+msgid "BOY_HEAVY"
+msgstr "It weighs a ton. Grab the other side."
+
+msgid "BOY_LIGHT"
+msgstr "Hey, the lights are on!"
+
+msgid "BOY_HEARD"
+msgstr "Quiet. Did you hear that?"
+
+msgid "BOY_DOOR"
+msgstr "No way, I'm not going in first."
+
+msgid "BOY_COLD"
+msgstr "Ugh, it stinks of damp."
+
+msgid "BOY_FIND"
+msgstr "Ooh, we'll get decent money for this."
+
+msgid "BOY_BELOW"
+msgstr "The water's gone. Who's first down?"
+
+msgid "BOY_UP"
+msgstr "So, is everybody out?"
+
+msgid "ASK_COUNT"
+msgstr "Are we the only ones walking around here?"
+
+msgid "TALK_COUNT_SAME"
+msgstr "As many as came in are walking about. For now."
+
+msgid "TALK_COUNT_MORE"
+msgstr "How many of you came in? Right. There's one more pair of feet than that. Count yourselves."
+
+msgid "ASK_WHO"
+msgstr "      Q   \"Who are you?\""
+
+msgid "WHO_YOU"
+msgstr "You are %s.      R   Count off"
+
+msgid "HINT_SHINE"
+msgstr "Two of you, shine your torches on him"
+
+msgid "LOST_ALONE"
+msgstr "It's dark. Nobody's near."
+
+msgid "LOST_LEFT"
+msgstr "You were left down here last time"
+
+msgid "LOST_FETCH"
+msgstr "One of you was left below. Go and fetch him."
+
+msgid "HAUL_TAKE"
+msgstr "E   Grab hold: %s"
+
+msgid "HAUL_HELP"
+msgstr "E   Help carry: %s"
+
+msgid "HAUL_ALONE"
+msgstr "Too heavy for one      E   Put it down"
+
+msgid "HAUL_DOWN"
+msgstr "E   Put it down"
+
+msgid "WORK_TAKE"
+msgstr "E   Take tag No. %d"
+
+msgid "WORK_RETURN"
+msgstr "E   Hang up tag No. %d"
+
+msgid "LOOT_RECEIVER"
+msgstr "Army receiver"
+
+msgid "LOOT_COIL"
+msgstr "Coil of copper cable"
+
+msgid "LOOT_WATCH"
+msgstr "Wristwatch, 1961"
+
+msgid "SET_BARKS"
+msgstr "Boys' remarks"
+
+msgid "TRIP_LEFT"
+msgstr "%s is still down there.\nThat wasn't him who came up."
+
+msgid "TRIP_LED"
+msgstr "You found the extra one. Everyone going home belongs here."

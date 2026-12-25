@@ -1,0 +1,84 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/language.gd" id="lang"]
+[ext_resource type="Script" path="res://scripts/ui/menu.gd" id="menu"]
+
+[sub_resource type="Gradient" id="Fade"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.01, 0.012, 0.014, 0.82, 0.01, 0.012, 0.014, 0.4, 0.01, 0.012, 0.014, 0)
+
+[sub_resource type="GradientTexture2D" id="Shade"]
+gradient = SubResource("Fade")
+width = 256
+height = 4
+
+[node name="SessionMenu" type="CanvasLayer"]
+script = ExtResource("menu")
+
+[node name="Shade" type="TextureRect" parent="."]
+anchor_right = 0.62
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = SubResource("Shade")
+expand_mode = 1
+
+[node name="Panel" type="PanelContainer" parent="."]
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 90.0
+offset_right = 520.0
+grow_vertical = 2
+
+[node name="Content" type="VBoxContainer" parent="Panel"]
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="Panel/Content"]
+text = "GAME_TITLE"
+
+[node name="Tagline" type="Label" parent="Panel/Content"]
+text = "GAME_TAGLINE"
+autowrap_mode = 2
+
+[node name="Status" type="Label" parent="Panel/Content"]
+text = "NET_PROMPT"
+autowrap_mode = 2
+
+[node name="Actions" type="VBoxContainer" parent="Panel/Content"]
+theme_override_constants/separation = 6
+
+[node name="Resume" type="Button" parent="Panel/Content/Actions"]
+text = "NET_RESUME"
+visible = false
+
+[node name="Solo" type="Button" parent="Panel/Content/Actions"]
+text = "MENU_SOLO"
+
+[node name="Host" type="Button" parent="Panel/Content/Actions"]
+text = "NET_HOST"
+
+[node name="Friend" type="Button" parent="Panel/Content/Actions"]
+text = "MENU_FRIEND"
+
+[node name="Join" type="Button" parent="Panel/Content/Actions"]
+text = "NET_JOIN"
+visible = false
+
+[node name="Settings" type="Button" parent="Panel/Content/Actions"]
+text = "MENU_SETTINGS"
+
+[node name="Leave" type="Button" parent="Panel/Content/Actions"]
+text = "NET_LEAVE"
+visible = false
+
+[node name="Quit" type="Button" parent="Panel/Content/Actions"]
+text = "MENU_QUIT"
+
+[node name="Address" type="LineEdit" parent="Panel/Content"]
+text = "127.0.0.1"
+placeholder_text = "NET_ADDRESS"
+max_length = 45
+visible = false
+
+[node name="Language" type="Button" parent="Panel/Content"]
+text = "SWITCH_LANGUAGE"
+script = ExtResource("lang")

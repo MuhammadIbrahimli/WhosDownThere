@@ -4,7 +4,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 msgid "MIC_INTRO"
-msgstr "Игра слышит микрофон. Записи нет."
+msgstr "Говорить с друзьями: V"
 
 msgid "MIC_SILENCE"
 msgstr "Тишина 3 секунды"
@@ -38,3 +38,12 @@ msgstr "Настроить"
 
 msgid "MIC_STOP"
 msgstr "Выключить"
+
+msgid "VOICE_MUTE"
+msgstr "Заглушить: %s"
+
+msgid "VOICE_UNMUTE"
+msgstr "Включить голос: %s"
+
+msgid "VOICE_LIVE"
+msgstr "Передача голоса"

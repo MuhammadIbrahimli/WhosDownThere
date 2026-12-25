@@ -1,40 +1,13 @@
 [gd_scene format=3]
 
-[sub_resource type="Environment" id="Environment_Room"]
-ambient_light_source = 2
-ambient_light_color = Color(0.45, 0.58, 0.65, 1)
-ambient_light_energy = 0.17
-tonemap_mode = 2
-
-[sub_resource type="StandardMaterial3D" id="Material_Concrete"]
-albedo_color = Color(0.38, 0.4, 0.41, 1)
-
-[sub_resource type="StandardMaterial3D" id="Material_Steel"]
-albedo_color = Color(0.17, 0.24, 0.23, 1)
-
-[sub_resource type="StandardMaterial3D" id="Material_Mattress"]
-albedo_color = Color(0.48, 0.46, 0.4, 1)
-
-[sub_resource type="StandardMaterial3D" id="Material_Lamp"]
-albedo_color = Color(1, 0.78, 0.44, 1)
-emission_enabled = true
-emission = Color(1, 0.65, 0.28, 1)
-emission_energy_multiplier = 2.0
-
-[sub_resource type="BoxMesh" id="Box"]
-size = Vector3(1, 1, 1)
+[ext_resource type="Script" path="res://scripts/encounters/shelter.gd" id="shelter"]
+[ext_resource type="Script" path="res://scripts/rooms/bunks.gd" id="dressing"]
 
 [sub_resource type="BoxShape3D" id="Shape_Floor"]
 size = Vector3(9, 0.2, 10)
 
 [sub_resource type="BoxShape3D" id="Shape_Ceiling"]
 size = Vector3(9, 0.2, 10)
-
-[sub_resource type="BoxShape3D" id="Shape_Back"]
-size = Vector3(9, 3, 0.2)
-
-[sub_resource type="BoxShape3D" id="Shape_Front"]
-size = Vector3(9, 3, 0.2)
 
 [sub_resource type="BoxShape3D" id="Shape_Partition"]
 size = Vector3(1.65, 2.1, 0.24)
@@ -69,351 +42,63 @@ size = Vector3(1.12, 0.1, 2.2)
 [sub_resource type="BoxShape3D" id="Shape_RightBunk1Frame1"]
 size = Vector3(1.12, 0.1, 2.2)
 
-[sub_resource type="BoxShape3D" id="Shape_SleeperBed"]
-size = Vector3(2.3, 0.14, 1.15)
-
 [node name="Bunks" type="StaticBody3D"]
-
-[node name="Environment" type="WorldEnvironment" parent="."]
-environment = SubResource("Environment_Room")
-
-[node name="Floor" type="MeshInstance3D" parent="."]
-position = Vector3(0, -0.1, 0)
-scale = Vector3(9, 0.2, 10)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Concrete")
 
 [node name="FloorCollision" type="CollisionShape3D" parent="."]
 position = Vector3(0, -0.1, 0)
 shape = SubResource("Shape_Floor")
 
-[node name="Ceiling" type="MeshInstance3D" parent="."]
-position = Vector3(0, 3.1, 0)
-scale = Vector3(9, 0.2, 10)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Concrete")
-
 [node name="CeilingCollision" type="CollisionShape3D" parent="."]
 position = Vector3(0, 3.1, 0)
 shape = SubResource("Shape_Ceiling")
-
-[node name="Back" type="MeshInstance3D" parent="."]
-position = Vector3(0, 1.5, -5)
-scale = Vector3(9, 3, 0.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Concrete")
-
-[node name="BackCollision" type="CollisionShape3D" parent="."]
-position = Vector3(0, 1.5, -5)
-shape = SubResource("Shape_Back")
-
-[node name="Front" type="MeshInstance3D" parent="."]
-position = Vector3(0, 1.5, 5)
-scale = Vector3(9, 3, 0.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Concrete")
-
-[node name="FrontCollision" type="CollisionShape3D" parent="."]
-position = Vector3(0, 1.5, 5)
-shape = SubResource("Shape_Front")
-
-[node name="Partition" type="MeshInstance3D" parent="."]
-position = Vector3(0, 1.05, 0)
-scale = Vector3(1.65, 2.1, 0.24)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Concrete")
 
 [node name="PartitionCollision" type="CollisionShape3D" parent="."]
 position = Vector3(0, 1.05, 0)
 shape = SubResource("Shape_Partition")
 
-[node name="LeftWall" type="MeshInstance3D" parent="."]
-position = Vector3(-4.5, 1.5, 0)
-scale = Vector3(0.2, 3, 10)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Concrete")
-
 [node name="LeftWallCollision" type="CollisionShape3D" parent="."]
 position = Vector3(-4.5, 1.5, 0)
 shape = SubResource("Shape_LeftWall")
-
-[node name="LeftPipe" type="MeshInstance3D" parent="."]
-position = Vector3(-4.25, 2.65, 0)
-scale = Vector3(0.16, 0.16, 9.8)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="LeftBunk0Frame0" type="MeshInstance3D" parent="."]
-position = Vector3(-3.78, 0.4, -2)
-scale = Vector3(1.12, 0.1, 2.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
 
 [node name="LeftBunk0Frame0Collision" type="CollisionShape3D" parent="."]
 position = Vector3(-3.78, 0.4, -2)
 shape = SubResource("Shape_LeftBunk0Frame0")
 
-[node name="LeftBunk0Mattress0" type="MeshInstance3D" parent="."]
-position = Vector3(-3.78, 0.53, -2)
-scale = Vector3(1, 0.16, 2.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
-
-[node name="LeftBunk0Frame1" type="MeshInstance3D" parent="."]
-position = Vector3(-3.78, 1.65, -2)
-scale = Vector3(1.12, 0.1, 2.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
 [node name="LeftBunk0Frame1Collision" type="CollisionShape3D" parent="."]
 position = Vector3(-3.78, 1.65, -2)
 shape = SubResource("Shape_LeftBunk0Frame1")
-
-[node name="LeftBunk0Mattress1" type="MeshInstance3D" parent="."]
-position = Vector3(-3.78, 1.7799999999999998, -2)
-scale = Vector3(1, 0.16, 2.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
-
-[node name="LeftBunk0Post00" type="MeshInstance3D" parent="."]
-position = Vector3(-4.3, 1, -3.06)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="LeftBunk0Post02" type="MeshInstance3D" parent="."]
-position = Vector3(-4.3, 1, -0.94)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="LeftBunk0Post20" type="MeshInstance3D" parent="."]
-position = Vector3(-3.26, 1, -3.06)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="LeftBunk0Post22" type="MeshInstance3D" parent="."]
-position = Vector3(-3.26, 1, -0.94)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="LeftBunk1Frame0" type="MeshInstance3D" parent="."]
-position = Vector3(-3.78, 0.4, 2)
-scale = Vector3(1.12, 0.1, 2.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
 
 [node name="LeftBunk1Frame0Collision" type="CollisionShape3D" parent="."]
 position = Vector3(-3.78, 0.4, 2)
 shape = SubResource("Shape_LeftBunk1Frame0")
 
-[node name="LeftBunk1Mattress0" type="MeshInstance3D" parent="."]
-position = Vector3(-3.78, 0.53, 2)
-scale = Vector3(1, 0.16, 2.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
-
-[node name="LeftBunk1Frame1" type="MeshInstance3D" parent="."]
-position = Vector3(-3.78, 1.65, 2)
-scale = Vector3(1.12, 0.1, 2.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
 [node name="LeftBunk1Frame1Collision" type="CollisionShape3D" parent="."]
 position = Vector3(-3.78, 1.65, 2)
 shape = SubResource("Shape_LeftBunk1Frame1")
-
-[node name="LeftBunk1Mattress1" type="MeshInstance3D" parent="."]
-position = Vector3(-3.78, 1.7799999999999998, 2)
-scale = Vector3(1, 0.16, 2.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
-
-[node name="LeftBunk1Post00" type="MeshInstance3D" parent="."]
-position = Vector3(-4.3, 1, 0.94)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="LeftBunk1Post02" type="MeshInstance3D" parent="."]
-position = Vector3(-4.3, 1, 3.06)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="LeftBunk1Post20" type="MeshInstance3D" parent="."]
-position = Vector3(-3.26, 1, 0.94)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="LeftBunk1Post22" type="MeshInstance3D" parent="."]
-position = Vector3(-3.26, 1, 3.06)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="RightWall" type="MeshInstance3D" parent="."]
-position = Vector3(4.5, 1.5, 0)
-scale = Vector3(0.2, 3, 10)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Concrete")
 
 [node name="RightWallCollision" type="CollisionShape3D" parent="."]
 position = Vector3(4.5, 1.5, 0)
 shape = SubResource("Shape_RightWall")
 
-[node name="RightPipe" type="MeshInstance3D" parent="."]
-position = Vector3(4.25, 2.65, 0)
-scale = Vector3(0.16, 0.16, 9.8)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="RightBunk0Frame0" type="MeshInstance3D" parent="."]
-position = Vector3(3.78, 0.4, -2)
-scale = Vector3(1.12, 0.1, 2.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
 [node name="RightBunk0Frame0Collision" type="CollisionShape3D" parent="."]
 position = Vector3(3.78, 0.4, -2)
 shape = SubResource("Shape_RightBunk0Frame0")
-
-[node name="RightBunk0Mattress0" type="MeshInstance3D" parent="."]
-position = Vector3(3.78, 0.53, -2)
-scale = Vector3(1, 0.16, 2.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
-
-[node name="RightBunk0Frame1" type="MeshInstance3D" parent="."]
-position = Vector3(3.78, 1.65, -2)
-scale = Vector3(1.12, 0.1, 2.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
 
 [node name="RightBunk0Frame1Collision" type="CollisionShape3D" parent="."]
 position = Vector3(3.78, 1.65, -2)
 shape = SubResource("Shape_RightBunk0Frame1")
 
-[node name="RightBunk0Mattress1" type="MeshInstance3D" parent="."]
-position = Vector3(3.78, 1.7799999999999998, -2)
-scale = Vector3(1, 0.16, 2.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
-
-[node name="RightBunk0Post00" type="MeshInstance3D" parent="."]
-position = Vector3(3.26, 1, -3.06)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="RightBunk0Post02" type="MeshInstance3D" parent="."]
-position = Vector3(3.26, 1, -0.94)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="RightBunk0Post20" type="MeshInstance3D" parent="."]
-position = Vector3(4.3, 1, -3.06)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="RightBunk0Post22" type="MeshInstance3D" parent="."]
-position = Vector3(4.3, 1, -0.94)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="RightBunk1Frame0" type="MeshInstance3D" parent="."]
-position = Vector3(3.78, 0.4, 2)
-scale = Vector3(1.12, 0.1, 2.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
 [node name="RightBunk1Frame0Collision" type="CollisionShape3D" parent="."]
 position = Vector3(3.78, 0.4, 2)
 shape = SubResource("Shape_RightBunk1Frame0")
-
-[node name="RightBunk1Mattress0" type="MeshInstance3D" parent="."]
-position = Vector3(3.78, 0.53, 2)
-scale = Vector3(1, 0.16, 2.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
-
-[node name="RightBunk1Frame1" type="MeshInstance3D" parent="."]
-position = Vector3(3.78, 1.65, 2)
-scale = Vector3(1.12, 0.1, 2.2)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
 
 [node name="RightBunk1Frame1Collision" type="CollisionShape3D" parent="."]
 position = Vector3(3.78, 1.65, 2)
 shape = SubResource("Shape_RightBunk1Frame1")
 
-[node name="RightBunk1Mattress1" type="MeshInstance3D" parent="."]
-position = Vector3(3.78, 1.7799999999999998, 2)
-scale = Vector3(1, 0.16, 2.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
+[node name="Shelter" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, -3.7)
+script = ExtResource("shelter")
 
-[node name="RightBunk1Post00" type="MeshInstance3D" parent="."]
-position = Vector3(3.26, 1, 0.94)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="RightBunk1Post02" type="MeshInstance3D" parent="."]
-position = Vector3(3.26, 1, 3.06)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="RightBunk1Post20" type="MeshInstance3D" parent="."]
-position = Vector3(4.3, 1, 0.94)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="RightBunk1Post22" type="MeshInstance3D" parent="."]
-position = Vector3(4.3, 1, 3.06)
-scale = Vector3(0.08, 2, 0.08)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="SleeperBed" type="MeshInstance3D" parent="."]
-position = Vector3(0, 0.34, -3.7)
-scale = Vector3(2.3, 0.14, 1.15)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Steel")
-
-[node name="SleeperBedCollision" type="CollisionShape3D" parent="."]
-position = Vector3(0, 0.34, -3.7)
-shape = SubResource("Shape_SleeperBed")
-
-[node name="SleeperMattress" type="MeshInstance3D" parent="."]
-position = Vector3(0, 0.5, -3.7)
-scale = Vector3(2.2, 0.18, 1.05)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
-
-[node name="Pillow" type="MeshInstance3D" parent="."]
-position = Vector3(-0.81, 0.65, -3.7)
-scale = Vector3(0.44, 0.12, 0.82)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Mattress")
-
-[node name="Lamp" type="MeshInstance3D" parent="."]
-position = Vector3(0, 2.85, -2.5)
-scale = Vector3(0.72, 0.1, 0.25)
-mesh = SubResource("Box")
-material_override = SubResource("Material_Lamp")
-
-[node name="WarmLight" type="OmniLight3D" parent="."]
-position = Vector3(0, 2.65, -2.5)
-light_color = Color(1, 0.76, 0.48, 1)
-light_energy = 1.8
-omni_range = 7.5
-shadow_enabled = true
+[node name="Dressing" type="Node3D" parent="."]
+script = ExtResource("dressing")

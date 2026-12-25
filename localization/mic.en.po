@@ -4,7 +4,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 msgid "MIC_INTRO"
-msgstr "The game uses your mic. Nothing is recorded."
+msgstr "Talk to friends: V"
 
 msgid "MIC_SILENCE"
 msgstr "Stay quiet for 3 seconds"
@@ -38,3 +38,12 @@ msgstr "Set up"
 
 msgid "MIC_STOP"
 msgstr "Disable"
+
+msgid "VOICE_MUTE"
+msgstr "Mute %s"
+
+msgid "VOICE_UNMUTE"
+msgstr "Unmute %s"
+
+msgid "VOICE_LIVE"
+msgstr "Transmitting voice"

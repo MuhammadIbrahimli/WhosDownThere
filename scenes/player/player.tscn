@@ -1,0 +1,73 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player.gd" id="1_player"]
+[ext_resource type="Texture2D" path="res://assets/decals/beam.png" id="2_beam"]
+
+[sub_resource type="CapsuleShape3D" id="BodyShape"]
+radius = 0.3
+height = 1.8
+
+[sub_resource type="SceneReplicationConfig" id="Movement"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:crouched")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:heading")
+properties/2/spawn = true
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:pitch")
+properties/3/spawn = true
+properties/3/replication_mode = 1
+properties/4/path = NodePath(".:light_on")
+properties/4/spawn = true
+properties/4/replication_mode = 1
+properties/5/path = NodePath(".:gear")
+properties/5/spawn = true
+properties/5/replication_mode = 2
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 4
+collision_mask = 5
+script = ExtResource("1_player")
+
+[node name="Body" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.9, 0)
+shape = SubResource("BodyShape")
+
+[node name="Model" type="Node3D" parent="."]
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(0, 1.62, 0)
+near = 0.04
+far = 220.0
+fov = 78
+
+[node name="Flashlight" type="SpotLight3D" parent="Camera"]
+visible = false
+position = Vector3(0.2, -0.22, -0.45)
+light_color = Color(0.9, 0.95, 1, 1)
+light_energy = 8.5
+light_projector = ExtResource("2_beam")
+light_volumetric_fog_energy = 1.6
+shadow_enabled = true
+shadow_bias = 0.03
+spot_range = 16.0
+spot_attenuation = 1.1
+spot_angle = 27.0
+spot_angle_attenuation = 0.2
+
+[node name="Spill" type="SpotLight3D" parent="Camera/Flashlight"]
+light_color = Color(0.9, 0.95, 1, 1)
+light_energy = 0.9
+light_volumetric_fog_energy = 0.0
+light_specular = 0.2
+spot_range = 9.0
+spot_attenuation = 1.2
+spot_angle = 62.0
+spot_angle_attenuation = 0.8
+
+[node name="Synchronizer" type="MultiplayerSynchronizer" parent="."]
+replication_config = SubResource("Movement")
+replication_interval = 0.0333333

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/encounters/encounter_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+grace_seconds = 120.0
+whisper_limit = 0.2
+stir = 0.22
+wake = 0.58
+awake = 1.0
+recovery = 0.13
+voice_gain = 2.6
+walk = 0.065
+run = 0.34
+crouch = 0.01
+impact = 0.62
+wall_factor = 0.2
+half_distance = 3.0

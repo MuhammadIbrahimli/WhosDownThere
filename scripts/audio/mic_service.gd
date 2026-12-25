@@ -1,7 +1,13 @@
 extends Node
 
+signal voice_packet(packet: PackedByteArray)
 signal level_changed(level: float)
 signal status_changed(key: String)
+
+const PCM = preload("res://scripts/audio/voice_pcm.gd")
+var _encoder: PCM
+var _energy := 0.0
+var _samples := 0
 
 const Calibration = preload("res://scripts/audio/mic_calibration.gd")
 const INTERVAL: float = 0.1
@@ -52,6 +58,9 @@ func _stop(key: String) -> void:
 	set_process(false)
 	_player.stop()
 	_capture.clear_buffer()
+	_encoder = null
+	_energy = 0.0
+	_samples = 0
 	_calibration = null
 	level = 0.0
 	level_changed.emit(level)
@@ -64,23 +73,30 @@ func _set_status(key: String) -> void:
 		status_changed.emit(key)
 
 
+func is_transmitting() -> bool:
+	return status == "MIC_LEVEL" and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED and Input.is_action_pressed("push_to_talk") and not multiplayer.get_peers().is_empty()
+
+
 func _process(delta: float) -> void:
-	_elapsed += delta
-	if _elapsed < INTERVAL:
-		return
-	_elapsed = fmod(_elapsed, INTERVAL)
-	var count: int = _capture.get_frames_available()
-	var rms: float = 0.0
-	if count > 0:
-		rms = _rms(_capture.get_buffer(count))
-	_update_level(rms)
-
-
-func _rms(frames: PackedVector2Array) -> float:
-	var energy: float = 0.0
+	var count := _capture.get_frames_available()
+	var frames := _capture.get_buffer(count) if count > 0 else PackedVector2Array()
 	for frame: Vector2 in frames:
-		energy += frame.length_squared()
-	return sqrt(energy / (2.0 * frames.size())) if not frames.is_empty() else 0.0
+		_energy += frame.length_squared()
+	_samples += count
+	if not is_transmitting():
+		_encoder = null
+	elif _encoder == null:
+		# Discard the buffer straddling the key press.
+		_encoder = PCM.new()
+	else:
+		for packet: PackedByteArray in _encoder.encode(frames, int(AudioServer.get_mix_rate())):
+			voice_packet.emit(packet)
+	_elapsed += delta
+	if _elapsed >= INTERVAL:
+		_elapsed = fmod(_elapsed, INTERVAL)
+		_update_level(sqrt(_energy / (2.0 * _samples)) if _samples > 0 else 0.0)
+		_energy = 0.0
+		_samples = 0
 
 
 func _update_level(rms: float) -> void:
@@ -95,5 +111,5 @@ func _update_level(rms: float) -> void:
 			_set_status("MIC_SPEAK" if _calibration.ticks < 50 else "MIC_RETRY")
 		Calibration.Phase.READY:
 			_set_status("MIC_LEVEL")
-	level = _calibration.level
+	level = clampf(_calibration.level * Settings.mic_gain, 0.0, 1.0)
 	level_changed.emit(level)
